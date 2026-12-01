@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Okiboru Tsukemen &amp; Ramen – Michelin Bib Gourmand Dipping Ramen | Atlanta &amp; New York</title>
+<meta name="description" content="Okiboru serves tsukemen (dipping ramen) and ramen with noodles made in-house and broth simmered about twice as long as typical ramen. Locations in Sandy Springs, Duluth, Buckhead, Ponce, Mall of Georgia, Kennesaw, New York, Brooklyn and Seoul. Order online.">
+<meta name="theme-color" content="#111111">
+<meta property="og:title" content="Okiboru Tsukemen &amp; Ramen">
+<meta property="og:description" content="Michelin Bib Gourmand recognized tsukemen and ramen. Noodles made in-house, broth simmered twice as long.">
+<meta property="og:image" content="https://static.spotapps.co/web/okiboru--com/custom/about/yuzu_chintan_with_gyokai.jpg">
+<link rel="preconnect" href="https://cdn.spotapps.co" crossorigin><link rel="preconnect" href="https://static.spotapps.co" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Okiboru Tsukemen & Ramen – Sandy Springs","url":"https://okiboru.com/","telephone":"+1-678-498-6530","email":"info@okiboru.com","servesCuisine":["Japanese","Ramen","Tsukemen"],"award":"MICHELIN Guide Bib Gourmand","address":{"@type":"PostalAddress","streetAddress":"6125 Roswell Rd Suite 800","addressLocality":"Sandy Springs","addressRegion":"GA","postalCode":"30328","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"11:30","closes":"15:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"17:30","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"17:30","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"11:30","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"11:30","closes":"21:00"}],"sameAs":["https://www.instagram.com/okiboru_atl","https://www.facebook.com/okiboruSS/","https://twitter.com/okiboru","https://www.yelp.com/biz/okiboru-tsukemen-and-ramen-sandy-springs-2"]}
+</script>
+<style>
+/* VOICE: calm, exact, a little proud – the craft of a noodle shop told with Apple-like restraint
+   IDEA: the counter – every bowl, shop and headline is a card you lift toward you
+   PICTURE: the shop's own film and photos; noodles and broth up close
+   COLOUR and TYPE: paper white, sumi black, one vermilion from the shop sign; Inter
+   LAYOUT: compact fixed bar, short film hero, action tiles, card grids straight away */
+:root{color-scheme:light;--bg:#f5f5f3;--card:#fff;--ink:#111;--mute:#6a6a66;--line:#e5e4e0;--red:#d22c1f;--red2:#b3241a;--hh:60px;--r:18px;--gap:clamp(12px,2vw,22px);--pad:max(20px,4vw);--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:calc(var(--hh) + 12px);scrollbar-gutter:stable;-webkit-text-size-adjust:100%}
+html.lock{overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(var(--pad),env(safe-area-inset-left))}
+h1,h2,h3{line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,44px);font-weight:700}
+.kick{font-size:14px;color:var(--mute);margin:0 0 6px}
+.lead{color:var(--mute);max-width:62ch;margin:10px 0 0}
+
+/* header – always fixed, never hides */
+.hdr{position:fixed;inset:0 0 auto;z-index:50;background:rgba(245,245,243,.84);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid rgba(0,0,0,.06);padding-top:env(safe-area-inset-top)}
+.hdr .wrap{height:60px;display:flex;align-items:center;gap:20px}
+.logo{display:block;flex:none}.logo img{height:34px;width:auto}
+.nav{display:flex;gap:24px;margin-left:auto;font-size:14px;font-weight:500}
+.nav a{text-decoration:none;opacity:.78;transition:opacity .2s}.nav a:hover{opacity:1}
+.cta{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:9px 16px;border-radius:999px;white-space:nowrap;border:0;transition:background .2s,transform .2s var(--ease)}
+.cta:hover{background:var(--red2)}.cta:active{transform:scale(.96)}
+.cta svg{width:16px;height:16px}
+.burger{display:none;margin-left:4px;width:44px;height:44px;border:0;background:none;border-radius:12px;place-items:center}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .3s var(--ease),opacity .2s;margin:4px 0}
+.hdr.open .burger span:nth-child(1){transform:translateY(6px) rotate(45deg)}.hdr.open .burger span:nth-child(2){opacity:0}.hdr.open .burger span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.drop{display:none}
+@media(max-width:880px){
+ .nav{display:none}.burger{display:grid}.hdr .cta{margin-left:auto;padding:9px 14px}
+ .drop{display:block;overflow:hidden;max-height:0;transition:max-height .35s var(--ease)}
+ .hdr.open .drop{max-height:420px}
+ .drop a{display:block;padding:14px max(var(--pad),env(safe-area-inset-left));text-decoration:none;font-weight:500;border-top:1px solid var(--line)}
+ .logo img{height:28px}
+}
+main{padding-top:calc(var(--hh) + env(safe-area-inset-top))}
+.view{animation:viewIn .5s var(--ease)}
+@keyframes viewIn{from{opacity:0;transform:translateY(10px)}}
+
+/* hero */
+.hero{padding-top:clamp(12px,2vw,24px)}
+.stage{position:relative;height:clamp(340px,62vh,620px);border-radius:var(--r);overflow:hidden;background:#111 center/cover no-repeat;color:#fff;isolation:isolate}
+.stage video,.stage>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stage::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(0,0,0,.74));z-index:1}
+.stage .txt{position:absolute;z-index:2;left:clamp(20px,4vw,48px);right:clamp(20px,4vw,48px);bottom:clamp(20px,4vw,44px)}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:5px 12px 5px 6px;font-size:13px;font-weight:500;margin-bottom:14px}
+.badge img{height:22px;width:auto;background:#fff;border-radius:999px;padding:2px 6px}
+.stage h1{font-size:clamp(34px,5.6vw,66px);font-weight:700}
+.stage p{margin:10px 0 18px;max-width:48ch;opacity:.92;font-size:clamp(15px,1.6vw,18px)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.ghost{display:inline-flex;align-items:center;padding:9px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.6);color:#fff;text-decoration:none;font-weight:600;font-size:14px;transition:background .2s;background:none}
+.ghost:hover{background:rgba(255,255,255,.15)}
+.vbtn{position:absolute;z-index:2;right:16px;top:16px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(0,0,0,.4);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;display:grid;place-items:center}
+.vbtn svg{width:14px;height:14px}
+@media(max-width:600px){.stage{height:min(60svh,480px)}}
+
+/* sections */
+.sec{padding-block:clamp(44px,6vw,80px) 0}
+.sec .head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:clamp(18px,2.4vw,28px)}
+.grid{display:grid;gap:var(--gap);grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{position:relative;background:var(--card);border-radius:var(--r);overflow:hidden;cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.04),0 6px 24px rgba(0,0,0,.05);transition:transform .45s var(--ease),box-shadow .45s var(--ease);text-align:left;border:0;padding:0;width:100%;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:4/3;overflow:hidden;background:#e4e3df}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.card .cb{padding:16px 18px 18px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card .tag{font-size:12px;color:var(--red);font-weight:600;letter-spacing:.01em}
+.card h3{font-size:19px;font-weight:600}
+.card .sum{font-size:14px;color:var(--mute);margin:2px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .more{display:none}
+@media(hover:hover){.card:hover{transform:translateY(-4px);box-shadow:0 2px 6px rgba(0,0,0,.05),0 18px 40px rgba(0,0,0,.10)}.card:hover .ph img{transform:scale(1.04)}}
+.card.ghosted{opacity:0}
+@media(max-width:600px){.card .cb{padding:10px 12px 14px}.card h3{font-size:15px}.card .tag{font-size:11px}.card .sum{font-size:12.5px;line-height:1.45}}
+
+/* small tiles (3 per row on phones) */
+.mini{display:grid;gap:var(--gap);grid-template-columns:repeat(5,minmax(0,1fr))}
+.mini.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.mini .card{padding:18px 16px;align-items:flex-start;gap:8px;min-height:128px}
+.mini .ic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:#fbe9e7;color:var(--red);flex:none}
+.mini .ic svg{width:18px;height:18px}
+.mini h3{font-size:15px}.mini .sum{font-size:13px;-webkit-line-clamp:2}
+.mini .tag{font-size:11.5px}
+@media(max-width:980px){.mini{grid-template-columns:repeat(3,minmax(0,1fr))}.mini.loc{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:600px){.mini.loc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.mini{gap:8px}.mini .card{padding:12px 10px;min-height:108px;gap:6px;border-radius:14px}.mini h3{font-size:13px}.mini .sum{font-size:11.5px}.mini .ic{width:28px;height:28px}.mini .tag{font-size:10.5px}}
+
+/* gallery */
+.gal{display:grid;gap:var(--gap);grid-template-columns:repeat(7,minmax(0,1fr))}
+.gal .card{border-radius:14px}.gal .ph{aspect-ratio:1}
+@media(max-width:980px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.gal{gap:8px}.gal .card{border-radius:12px}}
+
+/* story */
+.about{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(20px,4vw,56px);align-items:center}
+.about p{font-size:clamp(17px,1.8vw,20px);line-height:1.55;margin:14px 0 0}
+.about p.s{color:var(--mute);font-size:16px}
+.about .ph{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;background:#e4e3df}.about .ph img{width:100%;height:100%;object-fit:cover}
+.pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
+.pts div{background:var(--card);border-radius:14px;padding:12px 14px;font-size:13px;color:var(--mute)}
+.pts b{display:block;color:var(--ink);font-size:15px}
+@media(max-width:760px){.about{grid-template-columns:1fr}.about .ph{order:-1}.pts div{padding:10px;font-size:12px}.pts b{font-size:13px}}
+
+.plist{list-style:none;padding:0;margin:clamp(20px,3vw,32px) 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+.plist li{border-bottom:1px solid var(--line)}
+.plist a,.plist span.nl{display:flex;justify-content:space-between;gap:14px;padding:12px 0;text-decoration:none;font-size:14.5px}
+.plist small{flex:none;color:var(--mute);font-size:12.5px;text-align:right;max-width:40%}
+.plist a:hover b{text-decoration:underline}
+.plist b{font-weight:500}
+@media(max-width:700px){.plist{grid-template-columns:1fr}}
+
+.band{margin-top:clamp(44px,6vw,80px);background:#111;color:#fff}
+.band .wrap{padding-block:clamp(32px,5vw,56px);display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.band h2{font-size:clamp(24px,3vw,36px)}.band p{margin:6px 0 0;opacity:.7}
+footer{background:#111;color:rgba(255,255,255,.62);font-size:13px;border-top:1px solid rgba(255,255,255,.1)}
+footer .wrap{padding-block:28px calc(28px + env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+.soc{display:flex;gap:16px;flex-wrap:wrap}
+
+/* detail lists */
+.hl{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:1fr;gap:0}
+.hl li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hl small{display:block;color:var(--mute);font-size:13.5px}
+.hl li>span:first-child{flex:1}
+.hl .pr{flex:none;max-width:52%;font-variant-numeric:tabular-nums;font-weight:500;font-size:14.5px;text-align:right;line-height:1.4}
+.note{font-size:13px;color:var(--mute);margin:14px 0 0}
+
+/* modal */
+.ov{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:calc(var(--hh) + env(safe-area-inset-top) + 12px) 16px max(16px,env(safe-area-inset-bottom))}
+.ov.show{display:flex}
+.bd{position:absolute;inset:0;background:rgba(10,10,10,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:0;transition:opacity .4s ease}
+.ov.in .bd{opacity:1}
+.box{position:relative;width:min(720px,100%);max-height:100%;display:flex;justify-content:center}.box.small{width:min(460px,100%)}
+.sheet{position:relative;width:100%;max-height:calc(100vh - var(--hh) - 40px);max-height:calc(100dvh - var(--hh) - 40px - env(safe-area-inset-top) - env(safe-area-inset-bottom));background:var(--card);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 30px 80px rgba(0,0,0,.35);transform-origin:top left;will-change:transform}
+.sheet .ph{position:relative;aspect-ratio:16/10;flex:none;background:#e4e3df;touch-action:none;max-height:46vh}
+.sheet .ph img{width:100%;height:100%;object-fit:cover}
+.sheet.gal .ph{aspect-ratio:auto;max-height:none;flex:1;min-height:0;background:#111;display:flex}
+.sheet.gal .ph img{object-fit:contain;max-height:calc(100dvh - var(--hh) - 140px)}
+.x{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(20,20,20,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;display:grid;place-items:center;z-index:3;transition:background .2s,transform .2s var(--ease)}
+.x::before{content:"";position:absolute;inset:-4px}
+.x:hover{background:rgba(20,20,20,.8)}.x:active{transform:scale(.92)}
+.x svg{width:16px;height:16px}
+.sheet.nophoto .x{background:#efeeea;color:var(--ink)}
+.sbody{overflow-y:auto;overscroll-behavior:contain;padding:22px 26px 26px;-webkit-overflow-scrolling:touch;touch-action:pan-y;flex:1;min-height:0}
+.sheet.gal .sbody{flex:none;padding:14px 20px 16px}
+.sheet.nophoto .sbody{padding-right:64px}
+.sbody h3{font-size:clamp(22px,3vw,30px);font-weight:700}
+.sheet.gal .sbody h3{font-size:16px;font-weight:500}
+.sbody .tag{color:var(--red);font-size:13px;font-weight:600;margin:0 0 4px}
+.sbody p{color:var(--mute);margin:8px 0 0}
+.sbody .act{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn2{display:inline-flex;align-items:center;padding:9px 18px;border-radius:999px;background:#efeeea;text-decoration:none;font-weight:600;font-size:14px;border:0}
+.btn2:hover{background:#e4e3df}
+.olist{list-style:none;padding:0;margin:14px 0 0}
+.olist li{border-bottom:1px solid var(--line)}
+.olist a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 0;text-decoration:none;font-weight:500}
+.olist a span{color:var(--red);font-size:14px;font-weight:600;white-space:nowrap}
+.grab{display:none;width:40px;height:5px;border-radius:3px;background:rgba(255,255,255,.85);position:absolute;top:8px;left:50%;margin-left:-20px;z-index:3;box-shadow:0 0 6px rgba(0,0,0,.3)}
+.sheet.nophoto .grab{background:#d6d4cf;box-shadow:none}
+.arw{position:absolute;top:50%;width:48px;height:48px;margin-top:-24px;border-radius:50%;border:0;background:rgba(255,255,255,.92);display:grid;place-items:center;z-index:2;box-shadow:0 4px 18px rgba(0,0,0,.2);transition:transform .2s var(--ease),opacity .3s}
+.arw:hover{transform:scale(1.06)}.arw svg{width:18px;height:18px}
+.arw[disabled]{opacity:.3;cursor:default}
+.cnt{position:absolute;bottom:max(18px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:2;color:#fff;font-size:13px;font-variant-numeric:tabular-nums;opacity:.8}
+.slot{display:flex;flex-direction:column;min-height:0;max-height:100%;flex:1}
+@media(max-width:760px){.arw{display:none}.grab{display:block}.sbody{padding:18px 18px 22px}.sheet{border-radius:20px}.cnt{display:none}}
+@media(min-width:761px){.ov{padding-inline:84px}}
+
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.seen{opacity:1;transform:none}
+
+/* device preview */
+#pv{display:none;position:fixed;inset:0;z-index:200;background:#1c1c1e;flex-direction:column;align-items:center}
+#pv.show{display:flex}
+#pv .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;padding:12px;color:#fff;font-size:13px}
+#pv .bar button{border:0;background:#333;color:#fff;padding:8px 14px;border-radius:999px;font-size:13px}
+#pv .bar button.on{background:#fff;color:#111}
+#pv .dev{flex:1;width:100%;display:grid;place-items:start center;overflow:auto;padding:0 12px 16px}
+#pv iframe{border:0;background:#fff;border-radius:18px;height:min(860px,calc(100vh - 80px));transition:width .5s var(--ease);box-shadow:0 0 0 10px #000}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="hdr" id="hdr">
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="Okiboru – home"><img src="https://static.spotapps.co/web/okiboru--com/custom/logo_scroll.png" alt="Okiboru Tsukemen &amp; Ramen" width="328" height="116"></a>
+  <nav class="nav" aria-label="Main"><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#locations">Locations</a><a href="#press">Press</a><a href="#contact">Contact</a></nav>
+  <a class="cta" href="#order" aria-label="Order online"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1 14H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span>Order Online</span></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drop"><div><span></span><span></span><span></span></div></button>
+ </div>
+ <div class="drop" id="drop"><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#locations">Locations</a><a href="#press">Press</a><a href="#contact">Contact</a><a href="tel:+16784986530">Call Sandy Springs (678) 498-6530</a></div>
+</header>
+
+<main id="main"></main>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="Details">
+ <div class="bd" id="bd"></div>
+ <div class="box" id="box"><button class="arw" id="prev" style="left:-68px" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 18l-6-6 6-6"/></svg></button>
+ <div class="sheet" id="sheet"><div class="slot" id="slot"></div></div>
+ <button class="arw" id="next" style="right:-68px" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 18l6-6-6-6"/></svg></button></div>
+ <div class="cnt" id="cnt"></div>
+</div>
+
+<div id="pv" aria-label="Device preview">
+ <div class="bar"><b style="margin-right:6px">Device preview</b><button data-w="1280" class="on">PC 1280</button><button data-w="820">Tablet 820</button><button data-w="390">Phone 390</button><button id="pvx">✕ Close</button></div>
+ <div class="dev"><iframe id="pvf" name="pvframe" title="Site preview" style="width:1280px"></iframe></div>
+</div>
+
+<script>
+{
+/* ---------- images (served from Okiboru's existing image CDN, auto WebP/AVIF) ---------- */
+const CDN='https://cdn.spotapps.co/spothopper/image/fetch/f_auto,q_auto,c_fit,w_';
+const SP=(p,w=900)=>`${CDN}${w}/http://static.spotapps.co/spots/${p}/:original`;
+const CU=(p,w=900)=>`${CDN}${w}/https://static.spotapps.co/web/okiboru--com/custom/${p}`;
+const TEL='(678) 498-6530',TELH='tel:+16784986530',MAIL='info@okiboru.com';
+const map=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const ul=rows=>`<ul class="hl">${rows.map(r=>{const[n,a,b]=r;return`<li><span>${esc(n)}${a?`<small>${esc(a)}</small>`:''}</span>${b?`<span class="pr">${esc(b)}</span>`:''}</li>`}).join('')}</ul>`;
+const ext=(href,txt,cls='cta')=>`<a class="${cls}" href="${href}" target="_blank" rel="noopener">${txt} ↗</a>`;
+
+/* ---------- locations ---------- */
+const T={ss:'https://www.toasttab.com/okiboru/v3',du:'https://www.toasttab.com/okiboruduluth/v3',bh:'https://order.toasttab.com/online/okiboru-atlanta-2277-peachtree-road-northeast-suite-b',mg:'https://order.toasttab.com/online/okiboru-ramen-tsukemen-buford-em-3333-buford-drive-suite-vd01c-wbsqp',ke:'https://order.toasttab.com/online/okiboru-kennesaw-425-ernest-w-barrett-parkway-northwest-suite-4030',po:'https://order.toasttab.com/online/okiboru-ponce-675-ponce-de-leon'};
+const L=[
+{id:'sandy-springs',t:'Sandy Springs',tag:'Atlanta · Since 2020',addr:'6125 Roswell Rd Suite 800, Sandy Springs, GA 30328',tel:'(678) 498-6530',order:T.ss,
+ h:[['Mon – Thu','','11:30 AM – 3 PM · 5:30 – 9 PM'],['Friday','','11:30 AM – 3 PM · 5:30 – 10 PM'],['Saturday','','11:30 AM – 10 PM'],['Sunday','','11:30 AM – 9 PM']]},
+{id:'duluth',t:'Duluth',tag:'Georgia',addr:'3614 Satellite Blvd, Duluth, GA 30096',order:T.du,note:'The only location serving the Pork Chashu Rice Bowl.',
+ h:[['Monday','','Closed'],['Tue – Thu','','11:30 AM – 3 PM · 5:30 – 9 PM'],['Friday','','11:30 AM – 3 PM · 5:30 – 10 PM'],['Saturday','','11:30 AM – 10 PM'],['Sunday','','11:30 AM – 9 PM']]},
+{id:'buckhead',t:'Buckhead',tag:'Atlanta',addr:'2277 Peachtree Road NE, Suite B, Atlanta, GA 30309',order:T.bh,
+ h:[['Mon – Thu','','11:30 AM – 3 PM · 5 – 9 PM'],['Friday','','11:30 AM – 3 PM · 5 – 10 PM'],['Saturday','','11:30 AM – 10 PM'],['Sunday','','11:30 AM – 9 PM']]},
+{id:'ponce',t:'Ponce',tag:'Atlanta',addr:'675 Ponce De Leon Ave NE, N159, Atlanta, GA 30308',email:true,order:T.po,
+ h:[['Mon – Thu','','12 – 9 PM'],['Fri – Sat','','12 – 9:30 PM'],['Sunday','','12 – 8 PM']]},
+{id:'mall-of-georgia',t:'Mall of Georgia',tag:'Buford',addr:'3333 Buford Dr Ste VD01C, Buford, GA 30519',note:'Next to the Cheesecake Factory.',order:T.mg,
+ h:[['Sun – Thu','','11 AM – 9 PM'],['Fri – Sat','','11 AM – 10 PM']]},
+{id:'kennesaw',t:'Kennesaw',tag:'Now open',addr:'425 Ernest W Barrett Pkwy NE, Suite 4030, Kennesaw, GA 30141',tel:'(770) 575-4070',order:T.ke,
+ h:[['Mon – Thu','','11 AM – 3 PM · 5 – 9 PM'],['Friday','','11 AM – 3 PM · 5 – 10 PM'],['Saturday','','11 AM – 10 PM'],['Sunday','','11 AM – 9 PM']]},
+{id:'house-of-tsukemen',t:'House of Tsukemen',tag:'New York',addr:'117 Orchard St, New York, NY 10002',note:'Dine-in only – no takeout.',
+ h:[['Monday','','Closed'],['Tue – Fri','','12 – 3 PM · 5 – 9 PM'],['Saturday','','12 – 9 PM'],['Sunday','','12 – 8 PM']]},
+{id:'house-of-udon',t:'House of Udon',tag:'New York',addr:'124 2nd Ave, New York, NY 10003',
+ h:[['Monday','','Closed'],['Tue – Fri','','12 – 3 PM · 5 – 9 PM'],['Saturday','','12 – 9 PM'],['Sunday','','12 – 8 PM']]},
+{id:'house-of-tan-tan',t:'House of Tan Tan',tag:'Brooklyn',addr:'55 Water St, Space K4, Brooklyn, NY 11201',note:'Inside Time Out Market.',
+ h:[['Mon – Thu','','12 – 9 PM'],['Fri – Sat','','12 – 10 PM'],['Sunday','','12 – 9 PM']]},
+{id:'seoul',t:'Seoul',tag:'Korea',addr:'1F, 77-1, Yeouinaru-ro, Yeongdeungpo-gu, Seoul',ph:CU('locations/seoul_location_img.jpg')}
+];
+L[0].ph=CU('locations/location_atlanta.jpg');
+const locBody=l=>`<p>${esc(l.addr)}</p>${l.note?`<p class="note">${esc(l.note)}</p>`:''}${l.h?`<h4 style="margin:18px 0 0;font-size:15px">Hours</h4>${ul(l.h)}`:''}
+ ${l.tel?`<p>Phone: <a href="tel:+1${l.tel.replace(/\D/g,'')}">${l.tel}</a></p>`:''}${l.email?`<p>Email: <a href="mailto:${MAIL}">${MAIL}</a></p>`:''}
+ <div class="act">${l.order?ext(l.order,'Order online'):''}${ext(map('Okiboru '+l.addr),'Directions',l.order?'btn2':'cta')}${l.tel?`<a class="btn2" href="tel:+1${l.tel.replace(/\D/g,'')}">Call</a>`:''}</div>`;
+
+/* ---------- menus ---------- */
+const M=[
+{id:'tsukemen',t:'Tsukemen',tag:'Dipping noodles',ph:CU('about/yuzu_chintan_with_gyokai.jpg'),sum:'Our signature. Thick house-made noodles served beside a rich, concentrated dipping broth.',
+ it:[['Paitan','Rich chicken and fish broth'],['Spicy Paitan',''],['Wafu','Medium-rich broth, spinach, yuzu peel'],['Yuzu Chintan','Light broth with yuzu'],['Thick Noodles (Kaedama)','Extra noodles']]},
+{id:'ramen',t:'Ramen',tag:'In broth',ph:CU('about/tonkotsu_2.jpg'),sum:'Tonkotsu, truffle shoyu, tori chintan and paitan, plus a veggie-and-mushroom yasai.',
+ it:[['Tonkotsu','Pork broth, thin noodles'],['Spicy Tonkotsu',''],['Truffle Shoyu','Light chicken broth'],['Tori Chintan','Light chicken broth, chicken karaage'],['Tori Paitan','Rich chicken broth, chicken karaage'],['Spicy Tori Paitan',''],['Yasai','Veggie and mushroom broth, tofu'],['Spicy Yasai','']]},
+{id:'appetizers',t:'Appetizers',tag:'To start',ph:CU('about/okiboru_bun.jpg'),sum:'Okiboru buns, garlic nori fries, gyoza, ebi karaage and more.',
+ it:[['Okiboru Buns','2 bao buns'],['Garlic Nori Fries','Nori sesame salt, garlic aioli'],['Ebi Karaage','Panko shrimp'],['Crispy Gyoza','Pork dumplings, shoyu dip'],['Truffle Garlic Edamame',''],['Shoyu Brussels','Brussels sprouts, shoyu vinaigrette'],['Chashu Wrap','Pork chashu, pickled radish, umami mayo']]},
+{id:'rice',t:'Rice Bowls',tag:'Donburi',ph:SP('86/ac1b7e95d64ba1b7eb499640dec949'),sum:'Umami rice bowl with chashu, karaage or grilled tofu.',
+ it:[['Umami Rice Bowl','Pork chashu, chicken karaage or grilled tofu; soy glaze, umami mayo'],['Pork Chashu Rice Bowl','Duluth only · pork chashu, chili garlic paste, half egg']]},
+{id:'sides',t:'Sides & Drinks',tag:'Extras',ph:SP('01/84d54062c1447789f4dc82a6fc2e30'),sum:'Chili sauce, pickles and Ramune.',
+ it:[['Chili Sauce',''],['Pickled Cucumber',''],['Pickled Radish',''],['Spicy Pickled Cabbage',''],['Ramune Original','Drink'],['Ramune Melon','Drink'],['Coke Product','Drink']]},
+{id:'nyc-tsukemen',t:'House of Tsukemen',tag:'New York menu',ph:SP('40/a7fea30ae84232b40532d8282529d0'),sum:'A focused tsukemen counter on Orchard St, with a rich vegan tsukemen too.',
+ it:[['Tsukemen','Rich chicken and fish broth, cold thick noodles; pork or chicken'],['TonTori','Pork and chicken broth, thin noodles; pork or chicken'],['Vegan Tsukemen','Rich vegan broth, marinated tofu, cold thick noodles'],['Ebi Katsu','Panko shrimp, pickled cucumber'],['Okiboru Buns + Fries Combo','2 buns, half portion of garlic nori fries'],['Okiboru Buns',''],['Garlic Nori Fries',''],['Chashu Wrap','']]},
+{id:'nyc-udon',t:'House of Udon',tag:'New York menu',ph:SP('d1/b4d59132254777870a0cb482c21a3b'),sum:'Wide himokawa udon – dipping, in broth, or chilled matcha – with tempura.',
+ it:[['Himokawa Dipping Udon','Warm wide udon with cold yuzu dipping broth, plus tempura'],['Himokawa Udon in Broth','Wide udon in hot broth, plus tempura'],['Matcha Zaru Udon','Matcha udon served chilled with dipping broth, plus tempura'],['Vegan Himokawa Dipping Udon','Warm udon, vegetable dipping broth, vegetable tempura'],['Tempura à la carte','Apple wood smoked bacon · jumbo shrimp · purple sweet potato · onion · asparagus']]},
+{id:'brooklyn-tan-tan',t:'House of Tan Tan',tag:'Brooklyn menu',ph:CU('about/tori_chintan.jpg'),sum:'Tan tan tsukemen and ramen at Time Out Market.',
+ it:[['Tan Tan Tsukemen','Rich chicken broth, ground chicken tan tan, chicken dumplings, medium thick noodles','$21.00'],['Tan Tan Ramen','Same toppings, thin noodles','$19.50'],['Tori Paitan Ramen','Rich chicken broth, chicken dumplings, thin noodles','$19.50'],['Vegan Tsukemen','Rich vegan broth, marinated tofu, medium noodles','$21.00'],['Chicken Tempura Bao Bun','2 pcs','$8.00'],['Chicken Tempura Bao Bun + Fries','','$12.00'],['Garlic Nori Fries','','$7.50'],['Chicken Gyoza – Fried or Steamed','5 pcs','$8.00'],['Chicken Tempura','5 pcs','$10.00'],['Kae-Dama Medium Noodle','','$9.50'],['Kae-Dama Thin Noodle','','$5.00'],['Kae-Dama Matcha Noodle','','$9.50'],['Pickled Cucumber','','$4.00'],['Scallion','','$2.50'],['Mexican Coke / Mexican Sprite','Bottle','$4.50'],['Calpico · Ramune','','$4.00'],['Smeraldina Sparkling / Still','','$3.00'],['Diet Coke','8 oz glass','$3.00']]}
+];
+const MNOTE={tsukemen:'Ask your server about today’s availability at each location.'};
+
+/* ---------- actions ---------- */
+const ic=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+const I={bag:ic('<path d="M6 7h12l1 14H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/>'),tel:ic('<path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/>'),pin:ic('<path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/>'),mail:ic('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>')};
+const ORD=L.filter(l=>l.order);
+const A=[
+{id:'order',ic:'bag',t:'Order online',sum:'Pickup from 6 Georgia locations',body:`<p>Choose your location to order through Toast.</p><ul class="olist">${ORD.map(l=>`<li><a href="${l.order}" target="_blank" rel="noopener">${l.t}<span>Order ↗</span></a></li>`).join('')}</ul>`},
+{id:'call',ic:'tel',t:'Call us',sum:TEL,body:`<p>Sandy Springs: <a href="${TELH}">${TEL}</a><br>Kennesaw: <a href="tel:+17705754070">(770) 575-4070</a></p><div class="act"><a class="cta" href="${TELH}">Call ${TEL}</a></div>`},
+{id:'email',ic:'mail',t:'Email',sum:MAIL,body:`<p>For general questions, catering or press, email <a href="mailto:${MAIL}">${MAIL}</a>.</p><div class="act"><a class="cta" href="mailto:${MAIL}">Email us</a></div>`}
+];
+
+/* ---------- gallery ---------- */
+const G=[['40/a7fea30ae84232b40532d8282529d0','Tsukemen with sliced chashu and soft-boiled egg'],['66/476c3e6dc14614bbcf9de35f30c309','Guests enjoying food'],['bb/fa1421b71a4112a56761420d3c8639','Noodles up close'],['5c/dcad3877c34989b0e63236c31fa3da','House-made noodles'],['53/ff240ad31e458d90ce3dc2ad181e27','Tables ready for guests'],['98/db3acece6e454996f72b268ea4e8c8','Noodles, soft-boiled egg and grilled chashu'],['08/720ccfd33e433189b3a0af9c0bfc28','Kitchen'],['b0/99d0450c014b379f504a485d6b4f0b','Grilled chashu, greens and noodles'],['86/ac1b7e95d64ba1b7eb499640dec949','Grilled meat with spices'],['01/84d54062c1447789f4dc82a6fc2e30','Okiboru products up close'],['e8/fa8de834564337a6a0047e5396a381','Restaurant interior'],['4a/5a67cf21124b95b185bd68cd4ae715','Dining room, tables ready for guests'],['2f/138681e9a74e7cb8fed671ecaf6c6b','Interior'],['5f/17e9b813dd4c5fbec57686741c8e99','Bun filled with meat and vegetables'],['ab/59cac0c3d7426abeb14be02f9f543f','Noodles with soft-boiled egg and sliced chashu'],['61/8bf0a7ba354a44ba4a091e334cb37a','Bar area'],['9b/a97819feed4f0e87259b95a59992de','Okiboru products'],['f7/3bba2c6da448d6bf6459fccdbb2726','Guests enjoying food and drinks'],['ba/e17e544ac944e08fa71adbd41b6955','Dining area'],['d1/b4d59132254777870a0cb482c21a3b','Noodles held up with chopsticks'],['37/2997de8e3749098b0e4122711dc7fd','Fresh greens']];
+
+/* ---------- press ---------- */
+const P=[
+['The New York Times','Restaurant Review: At Okiboru, Soupless Ramen in a Stressless Setting','2023','https://www.nytimes.com/2023/03/07/dining/okiboru-restaurant-review.html','press_img_restaurant_review.jpg'],
+['The New York Times','Top 8 New York City Dishes of 2023','2023','https://www.nytimes.com/2023/12/13/dining/top-dishes-nyc-2023.html','The_chicken.jpg'],
+['MICHELIN Guide','Bib Gourmand – the only ramen restaurant to make the 2019 California list','2019','https://guide.michelin.com/us/en/california/article/news-and-views/michelin-guide-california-2019-bib-gourmand-selection','press_image_michelin_guide.jpg'],
+['The Infatuation','11 Of The Best Ramen Spots Across America','','https://www.theinfatuation.com/all/guides/best-ramen-america','press_page_food_image.jpg'],
+['Yelp','Top 50 Places to Eat in Manhattan','','https://www.yelp.com/collection/25ZaY4GVm0RZ9kh7miRDXA/Top-50-Places-to-Eat-in-Manhattan','yelp_article_image.jpg'],
+['The Atlanta Journal-Constitution','First Look: It’s all about the details at Okiboru Tsukemen & Ramen in Sandy Springs','','https://www.ajc.com/blog/atlanta-restaurants/first-look-all-about-the-details-okiboru-tsukemen-ramen-sandy-springs/msBXdA7X3OuQQ08TSeFA5J/','press_img_first_look.jpg'],
+['The Infatuation','Okiboru House of Tsukemen','','https://www.theinfatuation.com/new-york/reviews/okiboru-house-of-tsukemen-nyc-lower-east-side','press_img_okiboru_house.jpg'],
+['Los Angeles magazine','A New Tsukemen Joint in Chinatown Is Making Its Noodles In House Every Day','','https://www.lamag.com/article/okiboru-tsukemen-noodles/','okiboru_hyun_sean_park.jpg'],
+['The Infatuation','The Best Japanese Restaurants in NYC','','https://www.theinfatuation.com/new-york/guides/best-japanese-restaurants-nyc','the_food.jpg'],
+['24-7 Press Release','Okiboru Ramen Restaurant Opening New Location at Mall of Georgia','','https://www.24-7pressrelease.com/press-release/497774/okiboru-ramen-restaurant-opening-new-location-at-mall-of-georgia','press_img_okiboru_ramen.jpg'],
+['What Now Atlanta','Michelin-Rated Okiboru Ramen Restaurant To Open at the Aramore on Peachtree','','https://whatnowatlanta.com/michelin-rated-okiboru-ramen-restaurant-to-open-at-the-aramore-on-peachtree/','press_img_michelin_rated.jpg'],
+['Tomorrow News Today Atlanta','Michelin Awarded Ramen Shop to Open in Buckhead','2022','https://www.tonetoatl.com/2022/03/Okiboru-Opening-New-Peachtree-Battle-Buckhead-Restaurant.html','press_img_okiboru_buckhead.jpg'],
+['Narcity','A New Michelin-Rated Ramen Restaurant Is Opening Soon In Atlanta & It’s A Taste Of Japan','','https://www.narcity.com/atlanta/this-award-winning-restaurant-is-opening-in-atlanta-its-not-your-average-ramen','press_img_okiboru_dishes.jpg'],
+['Los Angeles Times','The guys behind Coachella just opened an In-N-Out-ish vegan burger restaurant in Koreatown','2018','https://www.latimes.com/food/dailydish/la-fo-re-newsfeed-vegan-burgers-20180821-story.html','press_img_la_times.jpg'],
+['Discovering LA','Okiboru prepares heavenly tsukemen noodles','','https://www.discovering-la.com/enjoy-heavenly-tsukemen-okiboru/','press_img_discovering_la.jpg'],
+['Eater LA','16 Essential Ramen Shops in Los Angeles','','https://la.eater.com/maps/best-essential-ramen-los-angeles','press_img_eater_okiboru_tsukemen.jpg'],
+['Eater LA','Brand New Eateries to Check Out in Los Angeles','2019','https://la.eater.com/2019/8/14/20804835/new-restaurants-los-angeles-openings-recent-summer-fall-winter-2019',''],
+['ABC7 Eye on LA','Taste the best food from around the world without leaving L.A.','','https://abc7.com/food/taste-the-best-food-from-around-the-world-without-leaving-la/4657601/','press_img_abc7.jpg'],
+['Thrillist','The Best Restaurants in Los Angeles Right Now','','https://www.thrillist.com/eat/los-angeles/best-restaurants-los-angeles','press_img_thrillist.jpg'],
+['Thrillist','Every Downtown LA Restaurant You Need to Try Right Now','','',''],
+['LA Weekly','’Tis the Season for Ramen, and L.A. Has Some of the Best','','https://www.laweekly.com/tis-the-season-for-ramen-and-l-a-has-some-of-the-best/','press_image_la_weekley.jpg']
+];
+const PF=P.slice(0,8);
+
+/* ---------- groups: what each card opens into ---------- */
+const GR={
+ menu:{small:false,list:M.map(m=>({ph:m.ph,tag:m.tag,t:m.t,sum:m.sum,body:ul(m.it)+`<div class="act"><a class="cta" href="#order">Order online</a><a class="btn2" href="#locations">Find a location</a></div>`}))},
+ act:{small:true,list:A.map(a=>({t:a.t,sum:a.sum,body:a.body}))},
+ loc:{small:false,list:L.map(l=>({ph:l.ph||null,tag:l.tag,t:'Okiboru '+l.t,sum:l.addr,body:locBody(l)}))},
+ gal:{small:false,gal:true,list:G.map(g=>({ph:SP(g[0],1600),t:g[1],sum:'',body:''}))},
+ press:{small:false,list:PF.map(p=>({ph:CU('press/'+p[4]),tag:p[0]+(p[2]?' · '+p[2]:''),t:p[1],sum:'',body:`<div class="act">${ext(p[3],'Read the article')}<a class="btn2" href="#press-all">All press</a></div>`}))}
+};
+
+const xbtn=`<button class="x" data-x aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>`;
+const main=document.getElementById('main');
+const card=(g,d,i,inner)=>`<article class="card rv" tabindex="0" role="button" aria-haspopup="dialog" data-i="${i}" aria-label="${esc(d.t)}">${inner}<div class="more">${d.body}</div></article>`;
+const photoCard=(g,d,i,lazy=true)=>card(g,d,i,`<div class="ph"><img src="${d.ph.replace('w_900','w_700')}" alt="${esc(d.t)} – Okiboru" ${lazy?'loading="lazy"':''} decoding="async" width="700" height="525"></div><div class="cb">${d.tag?`<span class="tag">${esc(d.tag)}</span>`:''}<h3>${esc(d.t)}</h3>${d.sum?`<p class="sum">${esc(d.sum)}</p>`:''}</div>`);
+
+function home(){
+ return `<div class="view">
+ <section class="hero wrap" id="top" aria-label="Welcome">
+  <div class="stage" id="stage" style="background-image:url('${SP('f0/f3a41be467453b8207581785d15333',1400)}')">
+   <video id="vid" muted playsinline loop preload="none" poster="${SP('f0/f3a41be467453b8207581785d15333',1400)}" aria-label="Okiboru film: noodles and broth being prepared"><source src="https://static.spotapps.co/website_videos/Okiboru_EditedVideo_Vimeo720p30_03102025.mp4" type="video/mp4"></video>
+   <button class="vbtn" id="vbtn" aria-label="Pause film"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
+   <div class="txt"><span class="badge"><img src="https://static.spotapps.co/web/okiboru--com/custom/michelin_logo.png" alt="MICHELIN Guide" height="22">Bib Gourmand recognized</span>
+   <h1>Okiboru Tsukemen &amp; Ramen</h1><p>Dipping ramen the way it is made in Japan – noodles made in-house every day, broth simmered about twice as long as typical ramen.</p>
+   <div class="btns"><a class="cta" href="#order">Order online</a><a class="ghost" href="#menu">See the menu</a></div></div>
+  </div>
+ </section>
+ <section class="wrap" style="margin-top:var(--gap)" aria-label="Quick actions">
+  <div class="mini three" data-group="act">${A.map((a,i)=>card('act',GR.act.list[i],i,`<span class="ic">${I[a.ic]}</span><h3>${a.t}</h3><p class="sum">${esc(a.sum)}</p>`).replace('<article ',`<article id="${a.id}" `)).join('')}</div>
+ </section>
+ <section class="sec wrap" id="menu" aria-labelledby="mh">
+  <div class="head"><div><p class="kick">Menu</p><h2 id="mh">Noodles first. Everything else, carefully.</h2></div></div>
+  <div class="grid" data-group="menu">${GR.menu.list.map((d,i)=>photoCard('menu',d,i,i>3)).join('')}</div>
+ </section>
+ <section class="sec wrap" id="story" aria-labelledby="sh">
+  <div class="about rv"><div><p class="kick">Our story</p><h2 id="sh">Tsukemen, from Japan to you.</h2>
+  <p>Tsukemen is one of Japan’s most loved noodle styles, yet still little known elsewhere. Our founders trained in Japan to master it – and opened Okiboru to share “dipping ramen” with everyone.</p>
+  <p class="s">Unlike traditional ramen, the noodles arrive separately from the broth – hence the name. We make our noodles on-site from scratch with our own recipe, and brew the broth about twice as long as typical ramen so it is rich enough for dipping. Alongside traditional pork chashu we grill pork ribs, marinated for hours for a smoky flavor, and our chefs developed a vegetarian broth for both tsukemen and ramen.</p>
+  <div class="pts"><div><b>In-house</b>Noodles made daily</div><div><b>2× longer</b>Broth simmer time</div><div><b>Vegetarian</b>Broth available</div></div></div>
+  <div class="ph"><img src="${CU('about/tonkotsu_2.jpg',1200)}" alt="Okiboru tonkotsu ramen" loading="lazy" width="1200" height="900"></div></div>
+ </section>
+ <section class="sec wrap" id="locations" aria-labelledby="lh">
+  <div class="head"><div><p class="kick">Locations</p><h2 id="lh">Ten counters, one craft.</h2><p class="lead">Six in Georgia, three in New York and one in Seoul. Tap a location for hours, directions and online ordering.</p></div></div>
+  <div class="mini loc" data-group="loc">${GR.loc.list.map((d,i)=>card('loc',d,i,`<span class="ic">${I.pin}</span><span class="tag">${esc(d.tag)}</span><h3>${esc(L[i].t)}</h3><p class="sum">${esc(L[i].addr.split(',').slice(-2).join(',').trim())}</p>`)).join('')}</div>
+ </section>
+ <section class="sec wrap" id="gallery" aria-labelledby="gh">
+  <div class="head"><div><p class="kick">Gallery</p><h2 id="gh">Inside Okiboru.</h2></div></div>
+  <div class="gal" data-group="gal">${GR.gal.list.map((d,i)=>card('gal',d,i,`<div class="ph"><img src="${SP(G[i][0],400)}" alt="${esc(d.t)}" loading="lazy" decoding="async" width="400" height="400"></div>`)).join('')}</div>
+ </section>
+ <section class="sec wrap" id="press" aria-labelledby="ph">
+  <div class="head"><div><p class="kick">Press</p><h2 id="ph">What they’re saying.</h2></div></div>
+  <div class="grid" data-group="press">${GR.press.list.map((d,i)=>photoCard('press',d,i)).join('')}</div>
+  <h3 id="press-all" style="font-size:20px;margin-top:clamp(28px,4vw,44px)">All press</h3>
+  <ul class="plist">${P.map(p=>`<li>${p[3]?`<a href="${p[3]}" target="_blank" rel="noopener"><b>${esc(p[1])}</b><small>${esc(p[0])}${p[2]?' · '+p[2]:''} ↗</small></a>`:`<span class="nl"><b>${esc(p[1])}</b><small>${esc(p[0])}</small></span>`}</li>`).join('')}</ul>
+ </section>
+ ${band()}</div>`;
+}
+const band=()=>`<section class="band" id="contact" aria-labelledby="ch"><div class="wrap"><div><h2 id="ch">Hungry? We’re ready.</h2><p>Order online from six Georgia locations, or call Sandy Springs at ${TEL} · <a href="mailto:${MAIL}" style="color:#fff">${MAIL}</a></p></div><div class="btns"><a class="cta" href="#order" style="font-size:16px;padding:12px 22px">Order online</a><a class="ghost" href="${TELH}" style="font-size:16px;padding:12px 22px">Call ${TEL}</a></div></div></section>
+<footer><div class="wrap"><span>Okiboru Tsukemen &amp; Ramen · 6125 Roswell Rd Suite 800, Sandy Springs, GA 30328 · <a href="${TELH}">${TEL}</a> · <a href="mailto:${MAIL}">${MAIL}</a></span>
+<span class="soc"><a href="https://www.instagram.com/okiboru_atl" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/okiboruSS/" target="_blank" rel="noopener">Facebook</a><a href="https://twitter.com/okiboru" target="_blank" rel="noopener">X (Twitter)</a><a href="https://www.yelp.com/biz/okiboru-tsukemen-and-ramen-sandy-springs-2" target="_blank" rel="noopener">Yelp</a><a href="https://okiboru.com/accessibility-page-01" target="_blank" rel="noopener">Accessibility</a><a href="#device-preview">Device preview</a></span>
+<span style="flex-basis:100%">© 2026 Okiboru. All rights reserved. · Renewal preview by Silver Fox Production ATL, Inc.</span></div></footer>`;
+
+/* header height → content offset */
+const hdr=document.getElementById('hdr');
+new ResizeObserver(()=>document.documentElement.style.setProperty('--hh',hdr.querySelector('.wrap').offsetHeight+'px')).observe(hdr);
+const burger=document.getElementById('burger');
+burger.onclick=()=>{const o=hdr.classList.toggle('open');burger.setAttribute('aria-expanded',o)};
+document.getElementById('drop').addEventListener('click',()=>{hdr.classList.remove('open');burger.setAttribute('aria-expanded',false)});
+
+/* router: single page, hashes scroll; #order opens the ordering card */
+let built=false;
+function route(){
+ const h=decodeURIComponent(location.hash.slice(1));
+ if(h==='device-preview'){openPV();return}
+ closePV();
+ if(!built){main.innerHTML=home();bind();built=true}
+ if(h==='order'){if(ov.classList.contains('show'))shut(true);const el=document.getElementById('order');open(el,true);history.replaceState(null,'',location.pathname+location.search);return}
+ if(ov.classList.contains('show'))shut(true);
+ const el=h&&document.getElementById(h);
+ if(el)requestAnimationFrame(()=>el.scrollIntoView({behavior:reduce()?'auto':'smooth'}));
+ else if(h==='top')scrollTo({top:0,behavior:'smooth'});
+}
+addEventListener('hashchange',route);
+document.addEventListener('click',e=>{const a=e.target.closest('a[href="#order"]');if(a&&!ov.contains(a)){e.preventDefault();hdr.classList.remove('open');open(document.getElementById('order'),true)}});
+
+function bind(){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+ main.querySelectorAll('.rv').forEach((el,k)=>{el.style.transitionDelay=(k%4)*50+'ms';io.observe(el)});
+ main.querySelectorAll('[data-group] .card').forEach(el=>{
+  el.addEventListener('click',()=>open(el));
+  el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(el)}});
+ });
+ const v=document.getElementById('vid'),vb=document.getElementById('vbtn');
+ if(v){const play=()=>{v.play().then(()=>{},()=>{})};
+  if(!reduce()){v.preload='auto';play()}else vb.innerHTML='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5v14l12-7z"/></svg>';
+  vb.onclick=()=>{if(v.paused){play();vb.setAttribute('aria-label','Pause film');vb.innerHTML='<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>'}else{v.pause();vb.setAttribute('aria-label','Play film');vb.innerHTML='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5v14l12-7z"/></svg>'}};
+  new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)v.pause();else if(vb.getAttribute('aria-label')==='Pause film'&&!reduce())play()})).observe(v);}
+}
+
+/* card overlay */
+const ov=document.getElementById('ov'),bd=document.getElementById('bd'),sheet=document.getElementById('sheet'),slot=document.getElementById('slot'),cnt=document.getElementById('cnt'),pb=document.getElementById('prev'),nb=document.getElementById('next');
+let grp=[],idx=0,group='',busy=false;
+const reduce=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
+function fill(){
+ const G0=GR[group],d=G0.list[idx],hasPh=!!d.ph;
+ document.getElementById('box').classList.toggle('small',!!G0.small);
+ sheet.classList.toggle('nophoto',!hasPh);sheet.classList.toggle('gal',!!G0.gal);
+ slot.innerHTML=(hasPh?`<div class="ph"><span class="grab"></span><img src="${G0.gal?d.ph:d.ph.replace(/w_\d+/,'w_1200')}" alt="${esc(d.t)}">${xbtn}</div>`:`<span class="grab"></span>${xbtn}`)+
+ `<div class="sbody">${d.tag?`<p class="tag">${esc(d.tag)}</p>`:''}<h3>${esc(d.t)}</h3>${d.sum&&group!=='loc'&&group!=='act'?`<p>${esc(d.sum)}</p>`:''}${d.body}</div>`;
+ cnt.textContent=grp.length>1?`${idx+1} / ${grp.length}`:'';
+ pb.disabled=idx===0;nb.disabled=idx===grp.length-1;
+ pb.style.display=nb.style.display=grp.length>1?'':'none';
+}
+const rectOf=el=>el.getBoundingClientRect();
+function flip(from,to,dur,done){
+ const s=from.width/to.width,sy=from.height/to.height;
+ sheet.style.transition='none';sheet.style.transform=`translate(${from.left-to.left}px,${from.top-to.top}px) scale(${s},${sy})`;sheet.style.opacity='.6';
+ sheet.getBoundingClientRect();
+ sheet.style.transition=`transform ${dur}ms var(--ease),opacity ${dur*.6}ms ease`;sheet.style.transform='';sheet.style.opacity='';
+ setTimeout(done||(()=>{}),dur);
+}
+function open(el,solo){
+ if(busy||!el)return;
+ if(ov.classList.contains('show'))shut(true);
+ const g=el.closest('[data-group]');group=g.dataset.group;grp=solo?[el]:[...g.querySelectorAll('.card')];idx=solo?0:grp.indexOf(el);
+ if(solo){const all=[...g.querySelectorAll('.card')];grp=all;idx=all.indexOf(el)}
+ document.documentElement.classList.add('lock');fill();ov.classList.add('show');
+ const to=rectOf(sheet),fr=rectOf(el),vis=fr.bottom>0&&fr.top<innerHeight;
+ requestAnimationFrame(()=>ov.classList.add('in'));
+ grp[idx].classList.add('ghosted');
+ if(reduce()){sheet.style.transform=''}
+ else if(vis){busy=true;flip(fr,to,420,()=>busy=false)}
+ else{sheet.style.transition='none';sheet.style.transform='translateY(30px) scale(.96)';sheet.style.opacity='0';sheet.getBoundingClientRect();sheet.style.transition='transform .4s var(--ease),opacity .3s';sheet.style.transform='';sheet.style.opacity=''}
+ sheet.querySelector('[data-x]').focus({preventScroll:true});
+}
+function shut(instant){
+ if(!ov.classList.contains('show'))return;
+ const el=grp[idx],r=el&&rectOf(el),to=rectOf(sheet);
+ ov.classList.remove('in');
+ const end=()=>{ov.classList.remove('show');sheet.style.cssText='';bd.style.opacity='';grp.forEach(c=>c.classList.remove('ghosted'));document.documentElement.classList.remove('lock');busy=false;if(!instant&&el&&r&&r.bottom>0&&r.top<innerHeight)el.focus({preventScroll:true})};
+ const vis=r&&r.bottom>0&&r.top<innerHeight;
+ if(instant||reduce()){end();return}
+ busy=true;
+ if(vis){const s=r.width/to.width,sy=r.height/to.height;sheet.style.transition='transform .38s var(--ease),opacity .3s ease .08s';
+  sheet.style.transform=`translate(${r.left-to.left}px,${r.top-to.top}px) scale(${s},${sy})`;sheet.style.opacity='0';}
+ else{sheet.style.transition='transform .3s var(--ease),opacity .3s';sheet.style.transform+=' scale(.92)';sheet.style.opacity='0'}
+ setTimeout(end,380);
+}
+function go(d){
+ const n=idx+d;if(busy||n<0||n>=grp.length){bounce(d);return}
+ busy=true;grp[idx].classList.remove('ghosted');
+ const out=reduce()?0:220;
+ sheet.style.transition=`transform ${out}ms ease-in,opacity ${out}ms ease-in`;sheet.style.transform=`translateX(${-d*60}px)`;sheet.style.opacity='0';
+ setTimeout(()=>{idx=n;fill();grp[idx].classList.add('ghosted');
+  sheet.style.transition='none';sheet.style.transform=`translateX(${d*60}px)`;sheet.getBoundingClientRect();
+  sheet.style.transition='transform .34s var(--ease),opacity .3s ease';sheet.style.transform='';sheet.style.opacity='';
+  setTimeout(()=>busy=false,out?300:0)},out);
+}
+function bounce(d){if(busy||reduce())return;sheet.style.transition='transform .18s ease';sheet.style.transform=`translateX(${-d*14}px)`;setTimeout(()=>{sheet.style.transform=''},180)}
+pb.onclick=()=>go(-1);nb.onclick=()=>go(1);
+bd.addEventListener('click',()=>shut());
+ov.addEventListener('click',e=>{if(e.target===ov||e.target===document.getElementById('box'))shut()});
+ov.addEventListener('click',e=>{if(e.target.closest('[data-x]'))shut();const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();const h=a.getAttribute('href');shut(true);if(h==='#order'){open(document.getElementById('order'),true);return}if(location.hash===h)route();else location.hash=h;}});
+addEventListener('keydown',e=>{
+ if(!ov.classList.contains('show'))return;
+ if(e.key==='Escape')shut();else if(e.key==='ArrowRight')go(1);else if(e.key==='ArrowLeft')go(-1);
+ else if(e.key==='Tab'){const f=[...ov.querySelectorAll('button:not([disabled]),a[href]')].filter(x=>x.offsetParent);if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}
+});
+/* gestures: horizontal = switch card, downward = close (only when content is scrolled to top) */
+let g=null;
+function gs(x,y,t){if(busy)return;const b=sheet.querySelector('.sbody');g={x0:x,y0:y,ax:'',onBody:!!(b&&b.contains(t)),st:b?b.scrollTop:0,t0:Date.now()}}
+function gm(x,y,ev){
+ if(!g)return;const dx=x-g.x0,dy=y-g.y0;
+ if(!g.ax){if(Math.hypot(dx,dy)<8)return;g.ax=Math.abs(dx)>Math.abs(dy)?'x':(dy>0&&(!g.onBody||g.st<=0)?'y':'scroll');}
+ if(g.ax==='scroll')return;
+ if(ev.cancelable)ev.preventDefault();
+ sheet.style.transition='none';
+ if(g.ax==='x'){const edge=(dx>0&&idx===0)||(dx<0&&idx===grp.length-1);sheet.style.transform=`translateX(${edge?dx*.25:dx}px)`;sheet.style.opacity=String(1-Math.min(Math.abs(dx)/600,.4))}
+ else{const d=Math.max(0,dy);sheet.style.transform=`translateY(${d}px) scale(${1-Math.min(d/2000,.06)})`;bd.style.opacity=String(1-Math.min(d/500,.7))}
+ g.dx=dx;g.dy=dy;
+}
+function ge(){
+ if(!g)return;const s=g;g=null;if(!s.ax||s.ax==='scroll')return;
+ const v=(s.ax==='x'?Math.abs(s.dx):s.dy)/Math.max(1,Date.now()-s.t0);
+ if(s.ax==='x'){const d=s.dx<0?1:-1;if((Math.abs(s.dx)>70||v>.5)&&grp[idx+d]){sheet.style.transform='';sheet.style.opacity='';go(d)}else{sheet.style.transition='transform .3s var(--ease),opacity .3s';sheet.style.transform='';sheet.style.opacity=''}}
+ else{bd.style.opacity='';if(s.dy>110||v>.6)shut();else{sheet.style.transition='transform .3s var(--ease)';sheet.style.transform=''}}
+}
+sheet.addEventListener('touchstart',e=>{const t=e.touches[0];gs(t.clientX,t.clientY,e.target)},{passive:true});
+sheet.addEventListener('touchmove',e=>{const t=e.touches[0];gm(t.clientX,t.clientY,e)},{passive:false});
+sheet.addEventListener('touchend',ge);sheet.addEventListener('touchcancel',ge);
+sheet.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button||e.target.closest('a,button'))return;gs(e.clientX,e.clientY,e.target);
+ const mv=ev=>gm(ev.clientX,ev.clientY,ev),up=()=>{removeEventListener('pointermove',mv);removeEventListener('pointerup',up);ge()};addEventListener('pointermove',mv);addEventListener('pointerup',up)});
+ov.addEventListener('touchmove',e=>{if(!sheet.contains(e.target)&&e.cancelable)e.preventDefault()},{passive:false});
+
+/* device preview */
+const pv=document.getElementById('pv'),pvf=document.getElementById('pvf');
+function openPV(){pv.classList.add('show');document.documentElement.classList.add('lock');if(!pvf.src)pvf.src='index.html#top'}
+function closePV(){if(pv.classList.contains('show')){pv.classList.remove('show');document.documentElement.classList.remove('lock')}}
+pv.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{pv.querySelectorAll('[data-w]').forEach(x=>x.classList.toggle('on',x===b));pvf.style.width=b.dataset.w+'px'});
+document.getElementById('pvx').onclick=()=>{location.hash='top'};
+if(window.name==='pvframe')document.querySelectorAll('a[href="#device-preview"]').forEach(a=>a.remove());
+
+route();
+}
+</script>
+<noscript><p style="padding:100px 20px">Okiboru Tsukemen &amp; Ramen – 6125 Roswell Rd Suite 800, Sandy Springs, GA 30328 · (678) 498-6530 · info@okiboru.com. Please enable JavaScript to view the menu and locations.</p></noscript>
+</body>
+</html>
